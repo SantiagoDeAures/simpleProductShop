@@ -1,0 +1,56 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading "Simple Product Shop" [level=1] [ref=e6]
+      - generic [ref=e7]: shopping_cart
+  - main [ref=e8]:
+    - generic [ref=e10]:
+      - heading "Products" [level=1] [ref=e11]
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - img "Wireless Headphones" [ref=e14]
+          - heading "Wireless Headphones" [level=2] [ref=e15]
+          - paragraph [ref=e16]: High-quality wireless headphones with noise cancellation.
+          - paragraph [ref=e17]: $79.99
+          - button "Add to Cart" [ref=e18]
+        - generic [ref=e19]:
+          - img "Smart Watch" [ref=e20]
+          - heading "Smart Watch" [level=2] [ref=e21]
+          - paragraph [ref=e22]: A smart watch with fitness tracking and notifications.
+          - paragraph [ref=e23]: $199.99
+          - button "Add to Cart" [ref=e24]
+        - generic [ref=e25]:
+          - img "Laptop Stand" [ref=e26]
+          - heading "Laptop Stand" [level=2] [ref=e27]
+          - paragraph [ref=e28]: Ergonomic laptop stand for better posture.
+          - paragraph [ref=e29]: $49.99
+          - button "Add to Cart" [ref=e30]
+        - generic [ref=e31]:
+          - img "Mechanical Keyboard" [ref=e32]
+          - heading "Mechanical Keyboard" [level=2] [ref=e33]
+          - paragraph [ref=e34]: Durable mechanical keyboard with customizable keys.
+          - paragraph [ref=e35]: $129.99
+          - button "Add to Cart" [ref=e36]
+        - generic [ref=e37]:
+          - img "USB-C Hub" [ref=e38]
+          - heading "USB-C Hub" [level=2] [ref=e39]
+          - paragraph [ref=e40]: Compact USB-C hub with multiple ports.
+          - paragraph [ref=e41]: $39.99
+          - button "Add to Cart" [ref=e42]
+        - generic [ref=e43]:
+          - img "HD Webcam" [ref=e44]
+          - heading "HD Webcam" [level=2] [ref=e45]
+          - paragraph [ref=e46]: High-definition webcam for video conferencing.
+          - paragraph [ref=e47]: $89.99
+          - button "Add to Cart" [ref=e48]
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - heading "Shopping Cart" [level=1] [ref=e52]
+        - generic [ref=e53]: 0 items
+      - generic [ref=e54]:
+        - paragraph [ref=e55]: Your cart is empty
+        - text: 🛒
+```
